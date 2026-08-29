@@ -1,0 +1,13 @@
+{
+  "name": "external-options-app",
+  "version": "1.0.0",
+  "description": "企业微信审批控件外部选项页面",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  }
+}

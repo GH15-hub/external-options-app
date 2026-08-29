@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>请选择</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- 顶部标题 -->
+    <div class="header">
+      <h1 id="pageTitle">请选择</h1>
+      <span id="selectHint" class="hint">单选</span>
+    </div>
+
+    <!-- 搜索框 -->
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="搜索..." />
+    </div>
+
+    <!-- 选项列表 -->
+    <div id="optionList" class="option-list"></div>
+
+    <!-- 底部确认按钮 -->
+    <div class="footer">
+      <button id="confirmBtn" class="btn-confirm" disabled>确认选择</button>
+    </div>
+  </div>
+
+  <!-- 加载提示 -->
+  <div id="loading" class="loading-overlay">
+    <div class="loading-spinner"></div>
+    <p>加载中...</p>
+  </div>
+
+  <!-- 引入企业微信JS-SDK -->
+  <script src="https://wwcdn.weixin.qq.com/node/open/js/wecom-jssdk-2.3.3.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
